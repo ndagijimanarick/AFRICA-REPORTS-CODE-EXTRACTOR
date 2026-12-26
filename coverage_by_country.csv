@@ -1,0 +1,55 @@
+﻿code,country,archive_seeds,bundled_pdf_candidates,source_labels
+DZ,Algeria,2,2,bank-of-algeria_dz | cpa-bank_dz
+AO,Angola,1,2,angola_accessbankplc_com | bda_ao
+BJ,Benin,1,22,Ecobank | boabenin_com | ubabenin_com
+BW,Botswana,3,74,absa_co_bw | bbs_co_bw | botswana_accessbankplc_com | stanbicbank_co_bw
+BF,Burkina Faso,2,37,Ecobank | burkina_coris_bank | societegenerale_bf
+BI,Burundi,3,21,Ecobank | brb_bi | interbankbdi_bi
+CV,Cabo Verde,3,33,Ecobank | bancobai_cv | bca_cv
+CM,Cameroon,2,21,Ecobank | cca-bank_com | commercialbank-cm_com
+CF,Central African Republic,1,1,Ecobank
+TD,Chad,1,13,Ecobank
+KM,Comoros,1,22,banque-comores_km
+CG,Republic of the Congo,1,8,Ecobank | mcm_brussels
+CD,DR Congo,2,20,Ecobank | boa-rdc_com | congo_accessbankplc_com | rawbank_com | tmb_cd
+CI,Côte d'Ivoire,2,24,Ecobank | ubacotedivoire_com
+DJ,Djibouti,2,2,banque-centrale_dj
+EG,Egypt,2,2,cibeg_com | ebank_com_eg | eg-bank_com | saib_com_eg
+GQ,Equatorial Guinea,0,1,bannge_com
+ER,Eritrea,0,0,
+SZ,Eswatini,2,1,fnbswaziland_co_sz | ib_swazibank_co_sz
+ET,Ethiopia,1,2,combanketh_et
+GA,Gabon,2,14,Ecobank | afgbankgabon_com
+GM,Gambia,2,17,Ecobank | agib_gm | gambia_accessbankplc_com
+GH,Ghana,2,39,Central_Bank | Ecobank | stanbicbank_com_gh
+GN,Guinea,2,26,Ecobank | bcrg_gn
+GW,Guinea-Bissau,1,14,Ecobank
+KE,Kenya,45,405,ABC | Absa | Access | BOA | Baroda | CBK | CIB | Consolidated | Cooperative | Credit | DBK | DIB | DTB | Ecobank | Equity_Group | Family | GTBank | Guardian | Gulf | HBL | HF | HabibAG | IM_Bank | India | KCB | KCB_Group | Kingdom | MOriental | MiddleEast | NCBA | NCBA_Group | National_Bank | Paramount | Premier | Prime | SBM | Sidian | Stanbic | StandardChartered | UBA | Victoria | nationalbank_co_ke
+LS,Lesotho,1,1,lpb_co_ls | standardlesothobank_co_ls
+LR,Liberia,1,26,Ecobank | accessbank_com_lr | ubaliberia_com
+LY,Libya,3,9,atib_ly | cbl_gov_ly | ncb_ly
+MG,Madagascar,2,31,bank-of-africa_net | boamadagascar_com | mcb_mg
+MW,Malawi,3,16,Ecobank | firstcapitalbank_co_mw | standardbank_co_mw
+ML,Mali,2,19,Ecobank | bdm-sa_com
+MR,Mauritania,0,2,bo_bcm_mr
+MU,Mauritius,2,100,absabank_mu | mu_statebank | sbmgroup_mu
+MA,Morocco,0,2,ammc_ma
+MZ,Mozambique,0,2,bancomoc_mz
+NA,Namibia,3,2,agribank_com_na | bon_com_na | firstrandnamibia_com_na
+NE,Niger,2,27,Ecobank | bin-niger_com
+NG,Nigeria,5,99,Ecobank | abbeybank_com | fidelitybank_ng | sterling_ng | unionbankng_com
+RW,Rwanda,16,276,Access | BK | BNR | BOA | BPR | BRD | Ecobank | Equity | IM_Bank | NCBA | RSE | Urwego | Zigama
+ST,Sao Tome and Principe,0,2,bistp_st | mx_bcstp_st
+SN,Senegal,2,21,Ecobank | sunubanksenegal_sn
+SC,Seychelles,3,20,bankofbaroda_sc | mcb_sc | scb_sc
+SL,Sierra Leone,2,10,Ecobank | bsl_gov_sl | sierraleone_accessbankplc_com
+SO,Somalia,1,1,centralbank_gov_so | ibsbank_so
+ZA,South Africa,3,195,Absa_Group | absa_africa | southafrica_accessbankplc_com
+SS,South Sudan,2,13,Ecobank | boss_gov_ss
+SD,Sudan,2,2,alnilebank_com | bankofkhartoum_com
+TZ,Tanzania,4,64,CRDB | Ecobank | dcb_co_tz | pbzbank_co_tz
+TG,Togo,1,16,Ecobank | bank-of-africa_net
+TN,Tunisia,2,54,bt_com_tn | bts_com_tn
+UG,Uganda,3,46,Ecobank | bracugandabankltd_com | imbankgroup_com | stanbic_co_ug
+ZM,Zambia,1,21,Ecobank | stanbicbank_co_zm | zambia_accessbankplc_com
+ZW,Zimbabwe,3,31,Ecobank | investor_zb_co_zw | stanbicbank_co_zw
